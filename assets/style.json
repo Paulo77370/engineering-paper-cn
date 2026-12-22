@@ -1,0 +1,10 @@
+{
+  "units": "page in mm, typography and strokes in pt",
+  "page": {"width":210,"height":297,"left":31.7,"right":31.7,"top":25,"bottom":24},
+  "body": {"eastAsia":"宋体","latin":"Times New Roman","size":12,"line":20,"indent":24,"align":"justify"},
+  "headings": {"eastAsia":"黑体","sizes":[17,15,14]},
+  "header":{"size":9,"rule":0.5},"caption":{"size":10.5,"line":16,"order":["zh","en"],"figure":"below","table":"above"},
+  "table":{"rules":[1.5,0.75,1.5],"vertical":false,"size":10.5,"repeat_header":true},
+  "equation":{"format":"OMML","tabs_mm":[73.3,146.5],"line":"auto"},
+  "art":{"line":0.78,"active":1.25,"ink":"#111111","accent":"#c5141e","raster_dpi":500,"width_mm":[95,145]}
+}

@@ -1,0 +1,6 @@
+图件/
+example.docx
+~$*.docx
+__pycache__/
+*.pyc
+.DS_Store
