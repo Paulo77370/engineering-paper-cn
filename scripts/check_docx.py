@@ -16,7 +16,7 @@ for arg in sys.argv[1:]:
   if len(set(ids(en)))!=len(ids(en)):bad.append('题注重号 '+en)
   for a,b in pairs:
    if a.split()[1]!=b.split()[1]:bad.append(a+' / '+b)
- if any('$' in a or '\\frac' in a or '�' in a for a in lines):bad.append('检查公式残留或乱码')
+ if any('$' in a or '\\frac' in a or chr(0xFFFD) in a for a in lines):bad.append('检查公式残留或乱码')
  if len(items('w:drawing'))!=len([s for s in lines if s.startswith('Figure ')]):bad.append('插图与英文图题数量不同')
  for tab in items('w:tbl'):
   if tab.find('w:tblPr/w:tblBorders',ns) is None:bad.append('检查表格边线')
